@@ -1,0 +1,78 @@
+/* Furkan Yaylacık — ortak tipografi sistemi
+   Paket 19: Tüm sayfalarda başlık ve gövde metni ölçülerini tutarlılaştırır.
+   Renk, yazı ailesi, sayfa yerleşimi ve bileşen tasarımlarını değiştirmez. */
+:root {
+  --fy-font-body: 1rem;
+  --fy-font-card: 0.875rem;
+  --fy-font-label: 0.75rem;
+  --fy-heading-1: clamp(2.25rem, 4.2vw, 3.25rem);
+  --fy-heading-2: clamp(1.5rem, 2.7vw, 1.95rem);
+  --fy-heading-3: clamp(1.25rem, 2vw, 1.5rem);
+  --fy-heading-4: 1.125rem;
+}
+
+/* Sayfa başlıkları */
+main h1 {
+  font-size: var(--fy-heading-1) !important;
+  line-height: 1.14 !important;
+}
+main h2 {
+  font-size: var(--fy-heading-2) !important;
+  line-height: 1.28 !important;
+}
+main h3 {
+  font-size: var(--fy-heading-3) !important;
+  line-height: 1.35 !important;
+}
+main h4 {
+  font-size: var(--fy-heading-4) !important;
+  line-height: 1.4 !important;
+}
+
+/* Blog kartı başlıkları, bölüm başlıklarından bir kademe küçük kalır. */
+main .blog-card h2 {
+  font-size: 1.375rem !important;
+  line-height: 1.32 !important;
+}
+
+/* Uzun biçimli yazıların gövde metni: mobil ve masaüstünde aynı temel ölçü. */
+main .prose {
+  font-size: var(--fy-font-body) !important;
+  line-height: 1.8 !important;
+}
+main .prose p,
+main .prose li {
+  font-size: var(--fy-font-body) !important;
+  line-height: 1.8 !important;
+}
+main .prose h4 {
+  font-size: 1.375rem !important;
+  line-height: 1.35 !important;
+}
+
+/* Çalışma alanı ve bilgilendirme sayfalarındaki uzun açıklamalar. */
+main article > section p:not([class~="text-xs"]),
+main article > section li {
+  font-size: var(--fy-font-body) !important;
+  line-height: 1.8 !important;
+}
+
+/* Kart açıklamaları ve yardımcı metinler içerik metninden bir kademe küçük kalır. */
+main .blog-card p.text-sm,
+main .soft-card p.text-sm {
+  font-size: var(--fy-font-card) !important;
+  line-height: 1.65 !important;
+}
+
+/* Küçük etiketler, tarih, breadcrumb ve form yardımcı metinleri bilinçli olarak küçük kalır. */
+@media (max-width: 640px) {
+  main h1 { line-height: 1.16 !important; }
+  main .prose,
+  main .prose p,
+  main .prose li,
+  main article > section p:not([class~="text-xs"]),
+  main article > section li {
+    font-size: 1rem !important;
+    line-height: 1.78 !important;
+  }
+}
