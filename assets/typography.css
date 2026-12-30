@@ -29,8 +29,9 @@ main h4 {
   line-height: 1.4 !important;
 }
 
-/* Blog kartı başlıkları, bölüm başlıklarından bir kademe küçük kalır. */
-main .blog-card h2 {
+/* Kart başlıkları, bölüm başlıklarından bir kademe küçük kalır. */
+main .blog-card h2,
+main a.soft-card > h2 {
   font-size: 1.375rem !important;
   line-height: 1.32 !important;
 }
@@ -46,8 +47,8 @@ main .prose li {
   line-height: 1.8 !important;
 }
 main .prose h4 {
-  font-size: 1.375rem !important;
-  line-height: 1.35 !important;
+  font-size: var(--fy-heading-4) !important;
+  line-height: 1.4 !important;
 }
 
 /* Çalışma alanı ve bilgilendirme sayfalarındaki uzun açıklamalar. */

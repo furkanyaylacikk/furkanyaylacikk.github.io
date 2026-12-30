@@ -28,3 +28,10 @@
 - Hosting, form, WhatsApp, Google/CDN hizmetleri, yurt dışına veri aktarımı ve veri saklama süreleri fiilî uygulamaya göre kontrol edilmelidir.
 - Hukuki metinler genel bilgilendirme metinleridir; gerçek veri işleme süreçleriyle karşılaştırılarak hukuk/KVKK uzmanı tarafından gözden geçirilmelidir.
 - Yerel işletme yapılandırılmış verisi, hizmet sunum koşulları ve Google yönergeleri ayrıca doğrulanmadan eklenmemiştir.
+
+
+## Paket 21 — Kaygı, Konya / Meram ve tipografi
+- Çalışma Alanları sayfasında Kaygı başlığının büyük/küçük harf tutarlılığı düzeltildi.
+- Konya / Meram yüz yüze hizmet adlandırması site genelindeki ilgili başlıklarda ve yönlendirmelerde eşitlendi.
+- Ortak tipografi standardı 42 HTML sayfasında kontrol edildi; kart başlıkları ve H4 ölçeği düzeltildi.
+- Not: Ana sayfadaki `profil.jpg` görsel yolu Paket 20'den devralınan eksik bir dosya referansıdır; görsel dosyası sağlanmadığından değiştirilmedi.
